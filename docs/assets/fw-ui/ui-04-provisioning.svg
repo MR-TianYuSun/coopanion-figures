@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="320" viewBox="0 0 240 320">
+  <defs>
+    <linearGradient id="prov" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E5E4E"/>
+      <stop offset="1" stop-color="#1C4638"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="320" fill="#000"/>
+  <rect width="240" height="320" fill="url(#prov)"/>
+
+  <!-- 提示卡 -->
+  <rect x="20" y="70" width="200" height="180" rx="16" fill="#FDF6E9" stroke="#D8B56A" stroke-width="1.5"/>
+
+  <!-- Wi-Fi 图标 -->
+  <circle cx="120" cy="100" r="4" fill="#D8B56A"/>
+  <path d="M104 92 a22 22 0 0 1 32 0" fill="none" stroke="#D8B56A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M96 82 a34 34 0 0 1 48 0" fill="none" stroke="#D8B56A" stroke-width="3" stroke-linecap="round"/>
+
+  <text x="120" y="132" text-anchor="middle" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#1C4638">未联网，已进入配网模式</text>
+
+  <text x="36" y="160" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#2E5E4E">1. 手机连接热点</text>
+  <text x="48" y="178" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#1C4638">AI-Passport-53AC</text>
+  <text x="36" y="202" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#2E5E4E">2. 浏览器打开</text>
+  <text x="48" y="220" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#1C4638">192.168.4.1</text>
+
+  <text x="120" y="300" text-anchor="middle" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="11" fill="#D8B56A">填写 Wi-Fi 后保存，设备自动重启</text>
+</svg>
