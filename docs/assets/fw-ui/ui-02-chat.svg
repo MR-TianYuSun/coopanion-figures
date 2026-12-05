@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="320" viewBox="0 0 240 320">
+  <defs>
+    <linearGradient id="scene2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a7a63"/>
+      <stop offset="1" stop-color="#1C4638"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="320" fill="#000"/>
+  <rect width="240" height="320" fill="url(#scene2)"/>
+
+  <rect width="240" height="30" fill="#000" opacity="0.22"/>
+  <text x="10" y="20" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#FFF8E7">对话中</text>
+  <circle cx="188" cy="15" r="3" fill="#FFF8E7"/>
+  <text x="196" y="19" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="10" fill="#FFF8E7">98%</text>
+
+  <!-- 角色（缩小） -->
+  <ellipse cx="120" cy="168" rx="34" ry="7" fill="#000" opacity="0.16"/>
+  <circle cx="104" cy="74" r="10" fill="#FFF8E7"/>
+  <circle cx="136" cy="74" r="10" fill="#FFF8E7"/>
+  <circle cx="120" cy="98" r="29" fill="#FFF8E7"/>
+  <rect x="99" y="120" width="42" height="46" rx="20" fill="#FFF8E7"/>
+  <circle cx="111" cy="98" r="3.8" fill="#1C4638"/>
+  <circle cx="129" cy="98" r="3.8" fill="#1C4638"/>
+  <ellipse cx="108" cy="166" rx="10" ry="5" fill="#FFF8E7"/>
+  <ellipse cx="132" cy="166" rx="10" ry="5" fill="#FFF8E7"/>
+
+  <!-- 气泡区（长文本 + 滚动条） -->
+  <rect x="8" y="196" width="224" height="116" rx="14" fill="#FDF6E9" stroke="#D8B56A" stroke-width="1.5"/>
+  <text x="20" y="218" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#1C4638">你好呀！今天过得怎么样？</text>
+  <text x="20" y="236" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#1C4638">我刚学会走路和眨眼，</text>
+  <text x="20" y="254" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#1C4638">还能陪你聊天、记工牌。</text>
+  <text x="20" y="272" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#1C4638">文字太长时，用上/下键</text>
+  <text x="20" y="290" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#1C4638">可以滚动查看全部内容…</text>
+  <rect x="218" y="204" width="4" height="100" rx="2" fill="#E6D8B4"/>
+  <rect x="218" y="204" width="4" height="44" rx="2" fill="#D8B56A"/>
+</svg>
