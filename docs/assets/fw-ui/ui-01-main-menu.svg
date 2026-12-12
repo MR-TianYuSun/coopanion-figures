@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="320" viewBox="0 0 240 320">
+  <defs>
+    <linearGradient id="scene" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a7a63"/>
+      <stop offset="1" stop-color="#1C4638"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="320" fill="#000"/>
+  <rect width="240" height="320" fill="url(#scene)"/>
+
+  <!-- 顶栏 -->
+  <rect width="240" height="30" fill="#000" opacity="0.22"/>
+  <text x="10" y="20" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="12" fill="#FFF8E7">咖啡馆</text>
+  <circle cx="188" cy="15" r="3" fill="#FFF8E7"/>
+  <text x="196" y="19" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="10" fill="#FFF8E7">98%</text>
+
+  <!-- 角色（示意） -->
+  <ellipse cx="120" cy="188" rx="42" ry="8" fill="#000" opacity="0.18"/>
+  <circle cx="100" cy="74" r="12" fill="#FFF8E7"/>
+  <circle cx="140" cy="74" r="12" fill="#FFF8E7"/>
+  <circle cx="120" cy="104" r="36" fill="#FFF8E7"/>
+  <rect x="94" y="132" width="52" height="56" rx="24" fill="#FFF8E7"/>
+  <circle cx="108" cy="104" r="4.5" fill="#1C4638"/>
+  <circle cx="132" cy="104" r="4.5" fill="#1C4638"/>
+  <ellipse cx="106" cy="186" rx="12" ry="6" fill="#FFF8E7"/>
+  <ellipse cx="134" cy="186" rx="12" ry="6" fill="#FFF8E7"/>
+
+  <!-- 底部菜单 3x2 -->
+  <rect x="8" y="200" width="224" height="112" rx="14" fill="#FDF6E9" stroke="#D8B56A" stroke-width="1.5"/>
+  <rect x="18" y="210" width="62" height="42" rx="10" fill="#FFF3DD" stroke="#D8B56A" stroke-width="2"/>
+  <text x="49" y="236" text-anchor="middle" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#2E5E4E">场景</text>
+  <text x="120" y="236" text-anchor="middle" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="13" fill="#2E5E4E">对话</text>
+  <text x="191" y="236" text-anchor="middle" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="13" fill="#2E5E4E">设置</text>
+  <text x="49" y="288" text-anchor="middle" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="13" fill="#2E5E4E">游戏</text>
+  <text x="120" y="288" text-anchor="middle" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="13" fill="#2E5E4E">工牌</text>
+  <text x="191" y="288" text-anchor="middle" font-family="-apple-system,'Microsoft YaHei',sans-serif" font-size="13" fill="#2E5E4E">更多</text>
+</svg>
