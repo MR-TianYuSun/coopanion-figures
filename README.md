@@ -102,6 +102,12 @@ Coopanion 桌宠的硬件形态：ESP32-C3 可穿戴 AI 工牌上的桌宠固件
 |---|---|---|
 | [FoloToy-AI-Passport-fullbeta2.0.bin](https://github.com/MR-TianYuSun/coopanion-figures/releases/download/firmware-passport-fullbeta2.0/FoloToy-AI-Passport-fullbeta2.0.bin) | 2.81 MB | `3aa7abe752d325eb6abf1737e181c6bf20401f3295067fae561472bc3172e380` |
 
+**完整烧录镜像：[`firmware-passport-full-v1`](https://github.com/MR-TianYuSun/coopanion-figures/releases/tag/firmware-passport-full-v1)**（bootloader + 分区表 + 应用，0x0 一次烧入，3.68 MB）
+
+| 资产 | 大小 | SHA256 |
+|---|---|---|
+| [FoloToy-AI-Passport-full.bin](https://github.com/MR-TianYuSun/coopanion-figures/releases/download/firmware-passport-full-v1/FoloToy-AI-Passport-full.bin) | 3.68 MB | `ca9251490f6b71a3b2afe7df5a3bafd992b74532e415713bb691da66e712d26a` |
+
 **更新版本：[`firmware-passport-fullBeta3.0`](https://github.com/MR-TianYuSun/coopanion-figures/releases/tag/firmware-passport-fullBeta3.0)**（2026-12-03 构建，prerelease）
 
 | 资产 | 大小 | SHA256 |
@@ -117,6 +123,7 @@ Coopanion 桌宠的硬件形态：ESP32-C3 可穿戴 AI 工牌上的桌宠固件
 ## SHA256
 
 ```
+ca9251490f6b71a3b2afe7df5a3bafd992b74532e415713bb691da66e712d26a  FoloToy-AI-Passport-full.bin
 2e27005e1adc3c9baa897c1ce06063efc75d8359fe7dcb8c4ba61bdb148421e4  laosun_figure_pack_v1.7.zip
 0de2db471f05038800937b063809cf6053223e9a42e8d84e4a82e84a3242c9d1  siyu_figure_pack_v4.1.zip
 3a6645092c5258227010a5a3626c72e8dccb77e9e37fc8759c8d0073c72c09fa  FoloToy-AI-Passport.bin
